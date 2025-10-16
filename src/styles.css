@@ -1,0 +1,22 @@
+.inputFields{
+    margin: 3px;
+    height: 30px;
+    box-shadow: 0px 0.5px lightslategrey;
+    border-width: 1.5px;
+    border-radius: 10px;
+    padding-left: 10px;
+
+}
+.buttonFields{
+    margin: 3px;
+    height: 30px;
+    box-shadow: 0px 0.5px lightslategrey;
+    border-width: 1.5px;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+.linkFields{
+    padding: 2px;
+    text-decoration: none;
+    color: darkgoldenrod;
+}

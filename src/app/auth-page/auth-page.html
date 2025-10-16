@@ -1,0 +1,13 @@
+<div class="authContainer">
+ <span class="title">Policy</span>
+  <div class="authDetails">
+     
+    <app-login *ngIf="currentView === 'login'" (viewChange)="swithView($event)"></app-login>
+    <app-create-account *ngIf="currentView === 'createAccount'"></app-create-account>
+    <app-forgot-username *ngIf="currentView === 'forgotUsername'"></app-forgot-username>
+    <app-forgot-password *ngIf="currentView === 'forgotPassword'"></app-forgot-password>
+  </div>
+  <div class="authLogo">
+    <img class="logo" src="policy.jpg" alt="policyLogo" />
+  </div>
+</div>

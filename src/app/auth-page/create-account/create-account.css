@@ -1,0 +1,14 @@
+.createAccountCmp{
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+}
+.ConditionText{
+    font-size: x-small;
+    align-self: center;
+}
+.greeting{
+    font-weight: bold;
+    align-self: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
